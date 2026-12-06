@@ -1,0 +1,19 @@
+{
+  "name": "hello-agents-my-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx my_main.ts",
+    "auto": "tsx auto_detect.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "openai": "^7.57.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
